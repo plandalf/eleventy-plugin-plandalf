@@ -1,0 +1,27 @@
+{
+  "name": "eleventy-plugin-plandalf",
+  "version": "1.0.0",
+  "description": "Plandalf Buy buttons, Checkouts and Deadline timers",
+  "license": "MIT",
+  "repository": "github:plandalf/eleventy-plugin-plandalf",
+  "keywords": [
+    "eleventy",
+    "eleventy-plugin",
+    "11ty"
+  ],
+  "files": [
+    "*.js",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  },
+  "scripts": {
+    "test": "node --test test.cjs",
+    "lint": "eslint *.js *.cjs"
+  },
+  "devDependencies": {
+    "eslint": "^10.0.0"
+  }
+}
