@@ -6,9 +6,9 @@ The browser loads Plandalf’s script at `https://<host>/js/plandalf-sdk.js` asy
 
 ## Install
 
-Use Eleventy 3.0 or later. Download `eleventy-plugin-plandalf-1.0.0.tgz` from [v1.0.0](https://github.com/plandalf/eleventy-plugin-plandalf/releases/tag/v1.0.0). Remove any separate Plandalf script tag.
+Use Eleventy 3.0 or later. Remove any separate Plandalf script tag.
 
-Run `npm install ./eleventy-plugin-plandalf-1.0.0.tgz`. Register it once in eleventy.config.js.
+Run `npm install eleventy-plugin-plandalf`. Register it once in eleventy.config.js.
 
 ```js
 import plandalf from 'eleventy-plugin-plandalf'
